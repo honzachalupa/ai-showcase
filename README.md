@@ -1,7 +1,8 @@
 ```markdown
+```markdown
 # AI-Assisted Development - Trendy 2025-2026
 
-Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno únor 2026).
+Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno 15.03.2026).
 
 ## 🚀 Hlavní trendy
 
@@ -12,6 +13,7 @@ Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno �
 - **Google Gemini 2.0 Flash** - nejrychlejší multimodální model
 - **Multi-agent orchestration** - autonomní týmy AI agentů
 - **Computer use API** - AI ovládá počítač (Anthropic, prosinec 2025)
+- **Background jobs pro agenty** - produkční běhy bez vlastního job systému (březen 2026)
 - 📁 Ukázka: `./01-ai-agents/`
 
 ### 2. **AI Coding Assistants - Agentic Era**
@@ -21,6 +23,7 @@ Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno �
 - **Devin AI** - plně autonomní AI software engineer (2025)
 - **Replit Agent** - build celé aplikace z promptu
 - **v0.dev** - Vercel's AI web builder (production-ready)
+- **PR Agent baseline** - auto PR popisy, návrhy patchů a review komentáře (březen 2026)
 - 📁 Ukázka: `./02-coding-assistants/`
 
 ### 3. **Prompt Engineering 2.0**
@@ -48,5 +51,6 @@ Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno �
 - **Hybrid search** - kombinace semantic + keyword + graph
 - **Agentic RAG** - AI rozhoduje, kdy a co načíst
 - **Real-time codebase sync** - AI vidí změny okamžitě
-- 📁 Ukázka: `./05-context
+- 📁 Ukázka: `
+```
 ```
