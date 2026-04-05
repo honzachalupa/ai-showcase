@@ -1,52 +1,106 @@
-```markdown
 # AI-Assisted Development - Trendy 2025-2026
 
-Přehled klíčových trendů ve vývoji softwaru s pomocí AI (aktualizováno únor 2026).
+Přehled klíčových trendů ve vývoji softwaru s pomocí AI.
 
-## 🚀 Hlavní trendy
+**Aktualizováno:** 05.04.2026
 
-### 1. **AI Agents s Tool Calling**
+## 🔔 Novinky (poslední 2 týdny)
 
-- **OpenAI o1** a **o3-mini** - reasoning modely s deep thinking (2025)
-- **Anthropic Claude Opus 4** - průlom v coding capabilities (leden 2026)
-- **Google Gemini 2.0 Flash** - nejrychlejší multimodální model
-- **Multi-agent orchestration** - autonomní týmy AI agentů
-- **Computer use API** - AI ovládá počítač (Anthropic, prosinec 2025)
-- 📁 Ukázka: `./01-ai-agents/`
+### 1. Gemma 4 (Google, 02.04.2026)
 
-### 2. **AI Coding Assistants - Agentic Era**
+- Nová generace otevřených modelů zaměřená na reasoning a agentic workflow.
+- Apache 2.0 licence, vhodné pro komerční i interní nasazení.
+- Nativní multimodalita (text + obraz, u menších variant i audio) a dlouhý kontext.
+- 📁 Ukázka v repu: `./06-local-models/ollama-basic.js` (lokální modely přes Ollama)
 
-- **Cursor Composer Mode** - autonomní multi-file refactoring
-- **GitHub Copilot Workspace** - od issue k PR automaticky
-- **Devin AI** - plně autonomní AI software engineer (2025)
-- **Replit Agent** - build celé aplikace z promptu
-- **v0.dev** - Vercel's AI web builder (production-ready)
-- 📁 Ukázka: `./02-coding-assistants/`
+### 2. Microsoft Agent Framework 1.0 (03.04.2026)
 
-### 3. **Prompt Engineering 2.0**
+- Production-ready verze s dlouhodobě stabilním API.
+- Multi-agent orchestrace, MCP integrace a workflow engine pro enterprise scénáře.
+- Silnější propojení agentů, nástrojů a memory providerů.
+- 📁 Ukázky v repu: `./01-ai-agents/multi-agent-system.js`, `./01-ai-agents/anthropic-tool-calling.js`
 
-- **Extended Thinking** - viditelné reasoning (o1, Claude Opus 4)
-- **Prompt optimization AI** - AI vylepšuje vlastní prompty
-- **Constitutional AI** - self-correcting prompts
-- **Meta-prompting** - prompty generující prompty
-- **Prompt caching** - nyní standard u všech providerů
-- 📁 Ukázka: `./03-prompt-patterns/`
+### 3. Copilot Cloud Agent: plánování, research a branch-first flow (01.-03.04.2026)
 
-### 4. **AI Code Review & Testing**
+- Agent umí nejprve vytvořit plán, potom implementovat změny.
+- Nově může pracovat na branchi bez okamžitého vytvoření PR.
+- Přibyly organizační guardrails (runner controls, signed commits, firewall rules).
+- 📁 Ukázky v repu: `./04-code-review/ai-code-review.js`, `./05-context-management/semantic-code-search.js`
 
-- **Automated PR workflows** - od review po merge
-- **AI-powered fuzzing** - automatické hledání edge cases
-- **Regression test generation** - AI detekuje co testovat
-- **Security vulnerability scanning** - real-time AI monitoring
-- **Performance profiling** - AI optimalizuje bottlenecks
-- 📁 Ukázka: `./04-code-review/`
+### 4. GitHub Copilot SDK (public preview, 02.04.2026)
 
-### 5. **Context Management & RAG 2.0**
+- SDK ve více jazycích (TypeScript, Python, Go, .NET, Java).
+- Přináší připravený agent runtime: tool calling, streaming, file ops, multi-turn sessions.
+- Umožňuje BYOK i enterprise integrace bez stavby orchestrace od nuly.
+- 📁 Ukázka v repu: `./07-ai-frameworks/vercel-ai-sdk.js` (analogický pattern pro streaming + tools)
 
-- **Infinite context** - GPT-6 (4M tokens), Gemini 2.0 (2M tokens)
-- **GraphRAG** - knowledge graphs místo jen vectors
-- **Hybrid search** - kombinace semantic + keyword + graph
-- **Agentic RAG** - AI rozhoduje, kdy a co načíst
-- **Real-time codebase sync** - AI vidí změny okamžitě
-- 📁 Ukázka: `./05-context
+## 🚀 Hlavní oblasti v repozitáři
+
+### 1) AI Agents a orchestrace
+
+- `./01-ai-agents/`
+- Tool calling, multi-agent spolupráce, structured outputs, reasoning.
+
+### 2) React AI aplikace
+
+- `./02-react-ai-apps/`
+- Integrace AI funkcí do frontend workflow.
+
+### 3) Prompt patterns
+
+- `./03-prompt-patterns/`
+- Chain of Thought, ReAct, few-shot dynamické prompty.
+
+### 4) AI code review a kvalita
+
+- `./04-code-review/`
+- Automatizované review scénáře, chyby, návrhy oprav.
+
+### 5) Context management a semantic search
+
+- `./05-context-management/`
+- Kontextové vyhledávání nad kódem a RAG-like přístup.
+
+### 6) Lokální modely
+
+- `./06-local-models/`
+- Ollama workflow pro private/local inference.
+
+### 7) AI frameworky
+
+- `./07-ai-frameworks/`
+- SDK přístupy, tool orchestrace, provider abstraction.
+
+### 8) Open-source modely a praktické dovednosti
+
+- `./08-open-source-models/`, `./09-ai-skills/`, `./10-ai-devops/`
+- Přehled modelů, skill patterns, provozní use-cases.
+
+## ⚡ Rychlé spuštění ukázek
+
+```bash
+npm install
+
+# Agenti
+npm run demo:agents
+
+# Prompt patterns
+npm run demo:cot
+npm run demo:react
+
+# Code review
+npm run demo:code-review
+
+# Semantic search
+npm run demo:semantic-search
+
+# Lokální modely (Ollama)
+npm run demo:ollama
 ```
+
+## 📚 Další dokumentace
+
+- `TRENDS.md` - chronologické update trendů
+- `MODEL-RECOMMENDATIONS.md` - doporučení modelů podle use-case
+- `QUICKSTART.md` - krok za krokem průvodce
+- `CHANGELOG.md` - historie změn

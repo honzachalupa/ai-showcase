@@ -1,108 +1,110 @@
-```markdown
-# Doporučené AI Modely (Únor 2026)
+# Doporučené AI Modely (Duben 2026)
 
-**Poslední aktualizace:** 26. února 2026
+**Poslední aktualizace:** 05.04.2026
 
-Tento dokument obsahuje aktuální doporučení pro výběr AI modelů podle use case.
+Tento dokument obsahuje praktická doporučení modelů podle aktuálních use-case.
 
 ## 🏆 Top modely podle kategorie
 
 ### Reasoning & Complex Problems
 
-**1. GPT-6** (nejnovější, únor 2026)
+**1. GPT-5.4 Pro**
 
-- Nový standard v reasoning modelech
-- 4M token context window
-- Vynikající výkon v komplexních scénářích
+- Nejvyšší výkon na náročných reasoning úlohách a debuggingu.
+- Vhodný pro složité architektonické změny a dlouhé tasky.
 - Cena: $$$$$
 
-**2. OpenAI o4-mini**
+**2. Claude Opus 4.6**
 
-- Stále silný reasoning model
-- Optimalizován pro rychlost
-- Cena: $$
+- Velmi silný v agentic codingu a code review.
+- Stabilní práce s dlouhým kontextem.
+- Cena: $$$$
 
-**3. DeepSeek R1** (open-source alternativa)
+**3. Gemini 3.1 Pro**
 
-- Konkuruje o1 za zlomek nákladů
-- Transparentní reasoning chain
-- Cena: Free
+- Silný univerzální model pro reasoning + produktivitu.
+- Dobrá volba pro multi-provider strategie.
+- Cena: $$$
 
 ### Coding & Development
 
-**1. GPT-6 Codex** (nejlepší, únor 2026)
+**1. GPT-5.4 Pro / GPT-5.3 Codex**
 
-- Nejnovější coding model s pokročilými schopnostmi
-- Výrazně rychlejší generování kódu
+- Nejlepší volba pro komplexní refactoring a návrh změn napříč repozitářem.
+- Vysoká kvalita patchů při multi-file změnách.
 - Cena: $$$$$
 
-**2. Claude Opus 5 Beta**
+**2. Claude Opus 4.6**
 
-- Nový benchmark pro coding
-- 1.5M token context
+- Výborný na code review, root-cause analýzu a plánování implementace.
+- Silný zejména u delších agentic sessions.
 - Cena: $$$$
 
-**3. GPT-5.3-Codex**
+**3. Gemini 3.1 Pro**
 
-- Stále velmi schopný model pro agentic coding
-- Cena: $$$$$
+- Dobrý kompromis výkon/cena pro každodenní vývoj.
+- Cena: $$$
 
 ### Multimodal (Vision, Audio, Video)
 
-**1. GPT-6** (nejlepší)
+**1. Gemini 3.1 Pro**
 
-- 4M token context
-- Pokročilé multimodální schopnosti
+- Silná multimodalita a dobrá integrace do cloud workflow.
+- Cena: $$$
+
+**2. GPT-5.4 Pro**
+
+- Vysoká kvalita multimodální analýzy v enterprise scénářích.
 - Cena: $$$$$
-
-**2. Gemini 2.0 Flash**
-
-- Stále rychlý a efektivní pro multimodalitu
-- Cena: $ / Free tier
 
 ### Chat & Conversational AI
 
-**1. GPT-6** (balanced)
+**1. Claude Opus 4.6**
 
-- Nejnovější a nejrychlejší odpovědi
-- Cena: $$$$$
-
-**2. Claude Opus 5 Beta**
-
-- Rychlé zpracování a vysoká kvalita
+- Přirozený styl, vysoká kvalita argumentace a shrnutí.
 - Cena: $$$$
 
-**3. GPT-4o**
+**2. GPT-5.4 Pro**
 
-- Stále dobrá kvalita a rychlost
+- Výborné pro přesné a konzistentní odpovědi.
+- Cena: $$$$$
+
+**3. Gemini 3.1 Pro**
+
+- Dobrá dostupnost napříč nástroji a platformami.
 - Cena: $$$
 
-### Local / On-Device
+### Local / On-Device / Open Models
 
-**1. Llama 4** (405B)
+**1. Gemma 4 (31B / 26B / E4B / E2B)**
 
-- GPT-4 level quality
-- Plně open-source
+- Aktuálně nejzajímavější open model family pro lokální agenty.
+- Apache 2.0 licence, podpora přes běžné OSS toolchainy.
+- Cena: Free (inference náklady dle HW)
+
+**2. Qwen 3 (72B)**
+
+- Silná open alternativa pro coding use-case.
 - Cena: Free
 
-**2. Qwen 3** (72B)
+**3. DeepSeek R1**
 
-- Nejlepší open-source coding model
-- Cena: Free
-
-**3. DeepSeek R1** (reasoning)
-
-- Open-source reasoning
+- Open reasoning model vhodný pro levnější experimentation.
 - Cena: Free
 
 ## 📊 Srovnávací tabulka
 
-| Use Case              | Nejlepší volba   | Levnější alternativa | Open-source    |
-| --------------------- | ---------------- | -------------------- | -------------- |
-| **Complex debugging** | GPT-6            | o4-mini              | DeepSeek R1    |
-| **Agentic coding**    | GPT-6 Codex      | Claude Opus 5 Beta   | -              |
-| **Coding assistant**  | Claude Opus 5    | GPT-5.3-Codex        | Qwen 3         |
-| **Chatbot**           | GPT-6            | Claude Opus 5 Beta   | Llama 4        |
-| **Multimodal**        | GPT-6            | Gemini 2.0 Flash     | -              |
+| Use Case              | Nejlepší volba          | Levnější alternativa | Open-source         |
+| --------------------- | ----------------------- | -------------------- | ------------------- |
+| **Complex debugging** | GPT-5.4 Pro             | Claude Opus 4.6      | DeepSeek R1         |
+| **Agentic coding**    | GPT-5.3 Codex / 5.4 Pro | Claude Opus 4.6      | Gemma 4 (self-host) |
+| **Code review**       | Claude Opus 4.6         | GPT-5.3 Codex        | Qwen 3              |
+| **Chatbot**           | Claude Opus 4.6         | Gemini 3.1 Pro       | Gemma 4             |
+| **Multimodal**        | Gemini 3.1 Pro          | GPT-5.4 Pro          | Gemma 4             |
+| **Local assistant**   | Gemma 4                 | Qwen 3               | DeepSeek R1         |
 
-```
+## ✅ Poznámky k výběru
+
+- Pro produkční enterprise scénáře je klíčová kombinace modelu + guardrails + observability.
+- Pro dlouhé a autonomní úlohy sleduj stabilitu při vyšším kontextu, ne jen benchmark skóre.
+- Pro interní nástroje často vyhrává hybridní strategie: cloud model pro těžké tasky + open model pro bulk workload.
